@@ -8,7 +8,7 @@
 * CommandDevices support named arguments in CommandMethods.
 * Support for MJPEG Cameras.
 * Streamlined DeviceAccessor implementations.
-* Better support for DeviceEventRecorders
+* New Recording API
 
 # 1.0
 Initial Release
