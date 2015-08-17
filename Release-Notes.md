@@ -1,4 +1,4 @@
-# 2.0 (pending)
+# 2.0
 * Improved performance of event transmission.
 * Improved durability and device isolation.
 * Filtering and Transformation of events available on most event graph nodes.
